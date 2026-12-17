@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order like a local</title>
+<meta name="claude:search" content="A coffee-ordering game: pick a country, then learn to order like a local at a Singapore kopitiam (kopi, teh, C, O, siew dai, peng) or an Italian espresso bar (caffè, macchiato, cappuccino, corretto). Build a drink from milk, sugar, strength and ice to see its local name, pick drinks from the menu, and watch each ingredient poured into a cup, glass or takeaway bag. Includes a scored challenge mode and pronunciation help.">
+<meta name="theme-color" content="#24150e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bodoni+Moda:ital,opsz,wght@0,6..96,600..800;1,6..96,600..800&family=Noto+Sans+SC:wght@700&family=Nunito+Sans:opsz,wght@6..12,400..800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-country="home">
+
+<!-- ============ HOME: pick a country ============ -->
+<section id="home" class="view home">
+  <header class="hero">
+    <h1>Order like a local</h1>
+    <p>Pick a counter. Learn the lingo, build your drink, and watch it made.</p>
+  </header>
+
+  <div class="doors">
+    <a class="door" href="#singapore" data-go="singapore">
+      <svg viewBox="0 0 400 280" class="shop" aria-hidden="true">
+        <defs>
+          <pattern id="tW" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#f6f7f4"/><path d="M0 .5H28M.5 0V28" stroke="#d8e0da" stroke-width="1.4"/></pattern>
+          <pattern id="tG" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#9fd6bf"/><path d="M0 .5H20M.5 0V20" stroke="#7fc0a6" stroke-width="1.4"/></pattern>
+          <linearGradient id="mb" x1="0" x2="1"><stop offset="0" stop-color="#fbfbfa"/><stop offset="1" stop-color="#e2e0dc"/></linearGradient>
+        </defs>
+        <rect width="400" height="280" fill="url(#tW)"/>
+        <rect y="150" width="400" height="56" fill="url(#tG)"/>
+        <rect y="206" width="400" height="74" fill="#bfa58a"/>
+        <path d="M0 206H400" stroke="#8d7258" stroke-width="3"/>
+        <rect width="400" height="66" fill="#c0262d"/>
+        <rect y="62" width="400" height="6" fill="#8e1a20"/>
+        <text x="22" y="46" class="sgsign">KOPITIAM</text>
+        <text x="378" y="44" text-anchor="end" class="sgzh">咖啡店</text>
+        <g transform="translate(52 196)">
+          <path d="M0 0H44L38 52H6Z" fill="#d8352a"/><path d="M4 0H40" stroke="#a8241c" stroke-width="6"/><circle cx="22" cy="20" r="6" fill="#a8241c"/>
+        </g>
+        <g transform="translate(300 196)">
+          <path d="M0 0H44L38 52H6Z" fill="#2f6fb7"/><path d="M4 0H40" stroke="#204f86" stroke-width="6"/><circle cx="22" cy="20" r="6" fill="#204f86"/>
+        </g>
+        <rect x="190" y="222" width="20" height="50" fill="#5d5650"/>
+        <ellipse cx="200" cy="274" rx="46" ry="7" fill="#4b4540"/>
+        <ellipse cx="200" cy="222" rx="120" ry="18" fill="url(#mb)" stroke="#c9c6c0" stroke-width="2"/>
+        <path d="M110 220q30 -6 52 2M220 214q30 4 60 -2" stroke="#cfcbc4" stroke-width="1.5" fill="none"/>
+        <ellipse cx="160" cy="218" rx="34" ry="7" fill="#fff" stroke="#bfc8c2" stroke-width="2"/>
+        <path d="M138 182h44q-2 30 -10 34h-24q-8 -4 -10 -34z" fill="#fff" stroke="#bfc8c2" stroke-width="2"/>
+        <path d="M140 190q20 6 40 0" stroke="#2e8b57" stroke-width="3" fill="none"/>
+        <ellipse cx="160" cy="182" rx="22" ry="4.5" fill="#9a6337"/>
+        <path d="M181 190c12 -2 13 14 -2 16" stroke="#bfc8c2" stroke-width="4" fill="none"/>
+        <path d="M152 172q-6 -10 0 -20q6 -10 0 -20M166 170q-6 -9 0 -18" stroke="#c9c2b8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <path d="M222 150h36l-4 68h-28z" fill="#a46d43" opacity=".92"/>
+        <path d="M222 150h36l-4 68h-28z" fill="none" stroke="#cfd8dc" stroke-width="3"/>
+        <rect x="228" y="156" width="12" height="11" rx="3" fill="#eaf6fb" opacity=".9"/><rect x="241" y="160" width="11" height="10" rx="3" fill="#eaf6fb" opacity=".9"/>
+        <path d="M246 150l10 -26" stroke="#e34b4b" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <span class="door-cap"><b>Singapore</b><span>Kopitiam: kopi, teh, and a language of their own</span></span>
+    </a>
+
+    <a class="door" href="#italy" data-go="italy">
+      <svg viewBox="0 0 400 280" class="shop" aria-hidden="true">
+        <defs>
+          <linearGradient id="chr" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#9aa3ad"/></linearGradient>
+          <linearGradient id="mb2" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dcdde0"/></linearGradient>
+        </defs>
+        <rect width="400" height="280" fill="#f4f3f1"/>
+        <rect y="70" width="400" height="120" fill="#e9e6e1"/>
+        <g fill="#c9a44c"><rect x="20" y="96" width="70" height="4"/><rect x="310" y="96" width="70" height="4"/></g>
+        <g class="shelf"><rect x="26" y="74" width="10" height="22" rx="2" fill="#2f5d3a"/><rect x="40" y="70" width="10" height="26" rx="2" fill="#8b2c23"/><rect x="54" y="76" width="10" height="20" rx="2" fill="#c98a2b"/><rect x="316" y="72" width="10" height="24" rx="2" fill="#24497f"/><rect x="330" y="76" width="10" height="20" rx="2" fill="#8b2c23"/><rect x="344" y="70" width="10" height="26" rx="2" fill="#2f5d3a"/></g>
+        <text x="140" y="126" text-anchor="middle" class="itsign">Bar</text>
+        <text x="140" y="150" text-anchor="middle" class="itsub">caffè · pasticceria</text>
+        <path d="M0 0H400V44H0Z" fill="#fff"/>
+        <path d="M0 0h40v44H0zM80 0h40v44H80zM160 0h40v44h-40zM240 0h40v44h-40zM320 0h40v44h-40z" fill="#1f4fa3"/>
+        <path d="M0 44a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0a20 14 0 0 0 40 0z" fill="#1f4fa3"/>
+        <path d="M40 44a20 14 0 0 0 40 0M120 44a20 14 0 0 0 40 0M200 44a20 14 0 0 0 40 0M280 44a20 14 0 0 0 40 0M360 44a20 14 0 0 0 40 0" fill="#fff"/>
+        <rect x="226" y="150" width="128" height="50" rx="10" fill="url(#chr)" stroke="#7d8790" stroke-width="2"/>
+        <rect x="246" y="140" width="88" height="14" rx="6" fill="#c9a44c"/>
+        <path d="M262 200v8h20v-8M302 200v8h20v-8" fill="#60676e"/>
+        <rect x="246" y="206" width="44" height="7" rx="3.5" fill="#222"/>
+        <rect x="0" y="212" width="400" height="16" fill="url(#mb2)" stroke="#c4c6ca"/>
+        <rect x="0" y="228" width="400" height="52" fill="#163a7a"/>
+        <path d="M0 246H400" stroke="#c9a44c" stroke-width="4"/>
+        <ellipse cx="120" cy="210" rx="30" ry="5.5" fill="#fff" stroke="#bfc3c8" stroke-width="2"/>
+        <path d="M102 186h36q-2 20 -8 23h-20q-6 -3 -8 -23z" fill="#fff" stroke="#bfc3c8" stroke-width="2"/>
+        <ellipse cx="120" cy="186" rx="18" ry="3.6" fill="#c68b52"/>
+        <path d="M137 191c10 -1 10 12 -2 13" stroke="#bfc3c8" stroke-width="3.5" fill="none"/>
+        <path d="M114 178q-5 -8 0 -16" stroke="#c9c4bd" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <rect x="160" y="192" width="22" height="20" rx="4" fill="#f7f7f7" stroke="#bfc3c8" stroke-width="2"/>
+        <rect x="158" y="186" width="26" height="7" rx="3" fill="#9aa3ad"/>
+      </svg>
+      <span class="door-cap"><b>Italy</b><span>Al bar: one word for espresso, and many ways to stain it</span></span>
+    </a>
+  </div>
+
+  <div class="soon">
+    <h2>Next stops</h2>
+    <p>More counters are coming. Each one has its own way to ask.</p>
+    <ul>
+      <li><b>Vietnam</b> cà phê sữa đá</li>
+      <li><b>Spain</b> cortado, carajillo</li>
+      <li><b>Greece</b> frappé</li>
+      <li><b>Türkiye</b> Türk kahvesi</li>
+      <li><b>Hong Kong</b> yuenyeung</li>
+      <li><b>Mexico</b> café de olla</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ COUNTRY: themed counter ============ -->
+<section id="country" class="view" hidden>
+  <header class="cbar">
+    <div class="cbar-in">
+      <button id="back" class="back" type="button" aria-label="Back to countries">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Countries</span>
+      </button>
+      <div class="ctitle"><h1 id="cName">Kopitiam</h1><p id="cSub"></p></div>
+      <button id="snd" class="snd" type="button" aria-pressed="true" aria-label="Sound on">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="mute" d="M16 9l6 6M22 9l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Mode">
+      <button role="tab" id="tab-make" data-mode="make" type="button">Make a drink</button>
+      <button role="tab" id="tab-menu" data-mode="menu" type="button">Menu</button>
+      <button role="tab" id="tab-play" data-mode="play" type="button">Challenge</button>
+    </nav>
+  </header>
+
+  <main class="cmain">
+    <div class="stagewrap" id="stagewrap">
+      <div class="bubble" id="bubble" hidden>
+        <span class="who" id="who"></span>
+        <p id="say"></p>
+      </div>
+      <svg id="stage" class="stage" role="img" aria-label="The drink being made"></svg>
+      <ol id="steps" class="steps" aria-label="Steps"></ol>
+    </div>
+
+    <div class="panel">
+      <!-- make -->
+      <div id="makeP">
+        <div class="ticket" id="ticket">
+          <p class="tk-lab" id="tkLab">Your order</p>
+          <h2 class="tk-name" id="tkName"></h2>
+          <p class="tk-say" id="tkSay"></p>
+          <p class="tk-gloss" id="tkGloss"></p>
+          <div class="tk-parts" id="tkParts"></div>
+          <div class="btns">
+            <button id="go" class="go" type="button">Make it</button>
+            <button id="hear" class="ghost" type="button">Hear it</button>
+            <button id="copy" class="ghost" type="button">Copy</button>
+          </div>
+        </div>
+        <p class="note" id="note" role="status" aria-live="polite"></p>
+        <div id="opts" class="opts"></div>
+      </div>
+
+      <!-- menu -->
+      <div id="menuP" hidden>
+        <p class="lede" id="menuLede"></p>
+        <div id="menuGrid" class="menu"></div>
+      </div>
+
+      <!-- challenge -->
+      <div id="playP" hidden>
+        <div class="hud">
+          <span id="hRound"></span><span id="hScore"></span><span id="hStreak"></span><span id="hBest"></span>
+        </div>
+        <div class="order" id="oCard">
+          <p class="o-who" id="oWho"></p>
+          <h2 class="o-name" id="oName"></h2>
+          <p class="o-help" id="oHelp"></p>
+        </div>
+        <div id="pOpts" class="opts"></div>
+        <div id="pChoices" class="choices"></div>
+        <div class="btns" id="pBtns">
+          <button id="serve" class="go" type="button">Serve it</button>
+          <button id="skip" class="ghost" type="button">Skip</button>
+        </div>
+        <div id="verdict" class="verdict" hidden role="status" aria-live="polite"></div>
+        <div id="pEnd" class="end" hidden></div>
+      </div>
+    </div>
+  </main>
+
+  <section class="tips">
+    <div class="tips-in">
+      <h2 id="tipsH">How to order here</h2>
+      <ul id="tips"></ul>
+      <p class="fine">Words and recipes vary from stall to stall and town to town; these are the common versions.</p>
+    </div>
+  </section>
+</section>
+
+<script src="js/audio.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/sg.js"></script>
+<script src="js/it.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
